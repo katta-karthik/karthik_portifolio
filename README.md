@@ -12,7 +12,9 @@ Welcome to my personal developer portfolio website, showcasing my work in **Auto
 - Sections for expertise, projects, open-source work, and contact links.
 - An About section with a short bio, experience, and engineering toolkit.
 
-The site uses HTML, CSS, system fonts, and a CSS animation showing agents collaborating, with a small JavaScript pause control. Project details expand with native HTML controls.
+The site uses static HTML, CSS, and JavaScript. The interactive agent illustration uses compressed WebP layers. The animation pauses offscreen and supports reduced motion. Project details expand with native HTML controls.
+
+DM Sans and Instrument Serif are self-hosted in `assets/` with their licenses. Technology marks come from [Simple Icons](https://simpleicons.org/).
 
 ---
 
