@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#06080d">
+  <meta name="theme-color" content="#101113">
   <title>Katta Karthik | AI Agent Engineer</title>
   <meta name="description" content="Katta Karthik builds autonomous AI agents that work 24/7, coordinate as a team, and improve over time. LangChain, LangGraph, and Deep Agents.">
   <meta name="author" content="Katta Karthik">
@@ -11,9 +11,13 @@
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://katta-karthik.github.io/">
   <meta property="og:title" content="Katta Karthik | AI Agent Engineer">
+  <meta property="og:image" content="https://katta-karthik.github.io/assets/karthik.webp">
+  <meta property="og:image:alt" content="Portrait of Katta Karthik">
+  <meta property="og:image:width" content="680">
+  <meta property="og:image:height" content="680">
   <meta property="og:description" content="Katta Karthik builds autonomous AI agents that work 24/7, coordinate as a team, and improve over time. LangChain, LangGraph, and Deep Agents.">
   <meta name="twitter:card" content="summary">
-  <link rel="icon" href="assets/plane.webp">
+  <link rel="icon" href="assets/scout.webp">
   <link rel="preload" href="assets/dm-sans.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="assets/instrument-serif.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="style.css">
@@ -25,117 +29,127 @@
     <symbol id="down" viewBox="0 0 24 24"><path d="M12 3v18m-7-7 7 7 7-7" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></symbol>
   </svg>
   <a class="skip" href="#main">Skip to content</a>
-  <header class="site-header">
-    <div class="shell masthead">
-      <a class="wordmark" href="#top">Katta Karthik<span aria-hidden="true">.</span></a>
-      <button class="menu" type="button" aria-label="Menu" aria-controls="navigation" aria-expanded="false" hidden><span></span><span></span></button>
-      <nav aria-label="Main navigation" id="navigation">
-        <a href="#projects">Projects</a>
-        <a href="#capabilities">Expertise</a>
-        <a href="#opensource">Open source</a>
-        <a href="#about">About</a>
-        <a href="#contact">Contact</a>
-      </nav>
-      <a class="resume" href="Katta_Karthik_Resume.pdf">Résumé <svg aria-hidden="true" class="icon"><use href="#external"/></svg></a>
-    </div>
-  </header>
-  <main id="main" tabindex="-1">
-    <section class="hero" aria-labelledby="hero-title">
-      <div class="shell intro">
-        <div class="hero-copy">
-          <p class="availability">Available for full-time roles</p>
-          <h1 id="hero-title">Katta Karthik<span>.</span></h1>
-          <p class="role">AI Agent Engineer</p>
-          <p class="pitch">I build AI agents that work together, 24/7. They split up tasks, check each other’s work, and get better with feedback.</p>
-          <div class="hero-actions">
-            <a class="primary" href="#projects">View projects <svg class="icon" aria-hidden="true"><use href="#down"/></svg></a>
-            <a class="social" href="https://github.com/katta-karthik" aria-label="GitHub" title="GitHub"><img class="brand-icon" src="assets/github.svg" alt="" width="21" height="21"></a>
-            <a class="social" href="https://www.linkedin.com/in/katta-karthik/" aria-label="LinkedIn" title="LinkedIn"><svg class="icon" aria-hidden="true" viewBox="0 0 24 24" fill="currentColor"><path d="M5.4 7.5a2.2 2.2 0 1 0 0-4.4 2.2 2.2 0 0 0 0 4.4ZM3.5 9.3h3.8V21H3.5zM9.7 9.3h3.6v1.6h.1c.5-.9 1.7-1.9 3.5-1.9 3.8 0 4.5 2.4 4.5 5.6V21h-3.8v-5.7c0-1.4 0-3.2-2-3.2-1.9 0-2.1 1.5-2.1 3.1V21H9.7z"/></svg></a>
-            <a class="social" href="mailto:kattakarthik8008@gmail.com" aria-label="Email Karthik" title="Email Karthik">
-              <svg class="icon" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"><rect x="2" y="4.5" width="20" height="15" rx="3"/><path d="m3 6 9 7 9-7"/></svg>
-            </a>
-          </div>
+  <div class="portfolio">
+    <aside class="profile" aria-labelledby="name">
+      <div class="portrait">
+        <div class="orbit" aria-hidden="true"></div>
+        <div class="photo">
+          <img src="assets/karthik.webp" width="680" height="680" fetchpriority="high" alt="Katta Karthik">
         </div>
-        <figure class="crew" aria-label="An illustrated AI research team. Select an agent to see its job.">
-          <div class="flight">
-            <svg aria-hidden="true" class="flight-path" viewBox="0 0 600 510" fill="none">
-              <path d="M102 239C4 299 93 341 104 298S-2 259 18 137C32 48 182 17 283 32" stroke="currentColor" stroke-width="1.3" stroke-dasharray="5 8" stroke-linecap="round"/>
-            </svg>
-            <button type="button" class="agent lead" aria-label="Meet the lead agent" aria-expanded="false" aria-controls="lead-note" disabled>
-              <img alt="" fetchpriority="high" src="assets/lead.webp" width="1025" height="1015">
-              <span id="lead-note" class="note"><b>Lead agent</b>I split up the question and write the final report.</span>
-            </button>
-            <button type="button" class="agent scout" aria-label="Meet the researcher" aria-expanded="false" aria-controls="scout-note" disabled>
-              <img alt="" src="assets/scout.webp" width="285" height="263">
-              <span id="scout-note" class="note"><b>Researcher</b>I find sources and share what I learn.</span>
-            </button>
-            <button type="button" class="agent helper" aria-label="Meet the fact-checker" aria-expanded="false" aria-controls="helper-note" disabled>
-              <img alt="" src="assets/helper.webp" width="296" height="298">
-              <span id="helper-note" class="note"><b>Fact-checker</b>I check the evidence and flag missing details.</span>
-            </button>
-            <img class="plane" src="assets/plane.webp" alt="" width="359" height="212">
-          </div>
-          <figcaption class="cue" aria-hidden="true" hidden>
-            <svg viewBox="0 0 46 25" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round">
-              <path d="M44 19Q18 24 3 4m1 11L3 4l11 1"/>
-            </svg>
-            <span>Click an agent</span>
-          </figcaption>
-        </figure>
-        <button type="button" class="motion" aria-label="Pause animation" hidden>
+        <img class="scout" src="assets/scout.webp" width="285" height="263" alt="">
+        <img class="helper" src="assets/helper.webp" width="296" height="298" alt="">
+        <button class="motion" aria-label="Pause animation" type="button" hidden>
           <svg viewBox="0 0 20 20" aria-hidden="true"><path d="M6 4v12m8-12v12" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
         </button>
       </div>
-    </section>
-    <div class="tools" aria-label="Technologies I use">
-      <ul class="shell">
-        <li><img src="assets/python.svg" alt="" width="27" height="27">Python</li>
-        <li><img src="assets/langchain.svg" alt="" width="29" height="29">LangChain</li>
-        <li><img src="assets/langgraph.svg" alt="" width="27" height="27">LangGraph</li>
-        <li><img src="assets/modelcontextprotocol.svg" alt="" width="27" height="27">MCP</li>
-        <li><img src="assets/fastapi.svg" alt="" width="25" height="25">FastAPI</li>
-        <li><img src="assets/docker.svg" alt="" width="31" height="31">Docker</li>
-      </ul>
-    </div>
-    <section class="shell projects editorial-section" id="projects" aria-labelledby="projects-title">
-      <div class="section-heading">
-        <h2 id="projects-title">Selected <em>projects</em></h2>
-        <a class="text-link" href="https://github.com/katta-karthik?tab=repositories">All repositories <svg aria-hidden="true" class="icon"><use href="#external"/></svg></a>
+      <div class="identity">
+        <h1 id="name"><a href="#top">Katta Karthik<span>.</span></a></h1>
+        <p class="role">AI Agent Engineer</p>
+        <p class="location"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M20 10c0 5-8 12-8 12S4 15 4 10a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10" r="2.7"/></svg>Hyderabad, India</p>
+        <p class="availability">Open to full-time roles</p>
       </div>
-      <div class="project-grid">
+      <div class="actions">
+        <a href="Katta_Karthik_Resume.pdf" class="resume">Résumé <svg aria-hidden="true" class="icon"><use href="#external"/></svg></a>
+        <a class="social" href="https://github.com/katta-karthik" aria-label="GitHub" title="GitHub"><img class="brand-icon" src="assets/github.svg" alt="" width="21" height="21"></a>
+        <a class="social" href="https://www.linkedin.com/in/katta-karthik/" aria-label="LinkedIn" title="LinkedIn"><svg class="icon" aria-hidden="true" viewBox="0 0 24 24" fill="currentColor"><path d="M5.4 7.5a2.2 2.2 0 1 0 0-4.4 2.2 2.2 0 0 0 0 4.4ZM3.5 9.3h3.8V21H3.5zM9.7 9.3h3.6v1.6h.1c.5-.9 1.7-1.9 3.5-1.9 3.8 0 4.5 2.4 4.5 5.6V21h-3.8v-5.7c0-1.4 0-3.2-2-3.2-1.9 0-2.1 1.5-2.1 3.1V21H9.7z"/></svg></a>
+        <a class="social" href="mailto:kattakarthik8008@gmail.com" aria-label="Email Karthik" title="Email Karthik">
+          <svg class="icon" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"><rect x="2" y="4.5" width="20" height="15" rx="3"/><path d="m3 6 9 7 9-7"/></svg>
+        </a>
+      </div>
+    </aside>
+
+    <main id="main" tabindex="-1">
+      <nav class="site-header" aria-label="Portfolio sections">
+        <a href="#top" aria-label="Overview" aria-current="location">
+          <span>Overview</span>
+          <svg class="icon" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"><path d="M3 10 12 2l9 8v11h-6v-7H9v7H3z"/></svg>
+        </a>
+        <a href="#projects">Projects</a>
+        <a href="#opensource">Open source</a>
+        <a href="#journey">Experience</a>
+        <a href="#about">About</a>
+      </nav>
+      <section class="overview" id="capabilities" aria-label="My specialty">
+        <p class="statement">I build autonomous AI agents that work <em>24/7</em> and <em>improve with feedback.</em></p>
+        <p>I use <strong>LangChain, LangGraph, and Deep Agents</strong> to put agents to work as a team. They split up tasks, check each other’s results, and pick up where they left off after an interruption.</p>
+        <a class="contribution" href="#opensource"><svg class="icon merge" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="6" cy="5" r="2.5"/><circle cx="6" cy="19" r="2.5"/><circle cx="18" cy="12" r="2.5"/><path d="M6 8v8M8 7q2 5 7.5 5"/></svg> Two contributions merged into LangChain’s Design Agent <svg class="icon" aria-hidden="true"><use href="#down"/></svg></a>
+      </section>
+
+      <section class="chapter projects" id="projects" aria-labelledby="projects-title">
+        <div class="section-heading">
+          <h2 id="projects-title">Selected projects</h2>
+          <a class="text-link" href="https://github.com/katta-karthik?tab=repositories">All repositories <svg aria-hidden="true" class="icon"><use href="#external"/></svg></a>
+        </div>
         <article class="project" id="deepscope" aria-labelledby="deepscope-title">
-          <div class="cover"><img src="assets/research.webp" loading="lazy" decoding="async" width="764" height="508" alt=""></div>
-          <div class="project-heading">
-            <p class="label">Research assistant</p>
-            <h3 id="deepscope-title">DeepScope</h3>
-          </div>
+          <div class="cover"><img src="assets/research.webp" decoding="async" width="764" height="508" alt=""></div>
           <div class="project-body">
-            <p>Ask a question and get a research report. Several agents investigate it at once, and another checks the evidence before the report is written.</p>
+            <h3 id="deepscope-title">DeepScope</h3>
+            <p>My agents research different parts of a question at the same time, then write one report with sources you can check.</p>
             <div class="project-links"><a class="text-link" href="https://github.com/katta-karthik/DeepScope">Source code <svg aria-hidden="true" class="icon"><use href="#external"/></svg></a></div>
             <details class="project-details">
-              <summary>Technical details</summary>
-              <p class="stack">LangChain Deep Agents · LangGraph · Filesystem context</p>
+              <summary>How I built it</summary>
+              <p class="stack">LangChain Deep Agents · LangGraph</p>
+              <figure class="research-flow">
+                <figcaption>Example question<br><strong>“What should I look for in a used car?”</strong></figcaption>
+                <svg class="routes" aria-hidden="true" viewBox="0 0 300 32" preserveAspectRatio="none">
+                  <path d="M150 0v8q0 8-8 8H58q-8 0-8 8v8M150 0v32M150 0v8q0 8 8 8h84q8 0 8 8v8"/>
+                </svg>
+                <ul>
+                  <li><img src="assets/scout.webp" alt="" width="285" height="263">Price</li>
+                  <li><img src="assets/helper.webp" alt="" width="296" height="298">Reliability</li>
+                  <li><img src="assets/scout.webp" alt="" width="285" height="263">Upkeep</li>
+                </ul>
+                <svg class="routes join" aria-hidden="true" viewBox="0 0 300 32" preserveAspectRatio="none">
+                  <path d="M50 0v8q0 8 8 8h84q8 0 8 8v8M150 0v32M250 0v8q0 8-8 8h-84q-8 0-8 8v8"/>
+                </svg>
+                <div class="report"><svg class="icon" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 2h9l5 5v15H5zM14 2v6h5M8 14l3 3 5-5"/></svg>One report with checked sources</div>
+              </figure>
+              <p class="decision">I gave each researcher a separate place to save notes so the lead agent can focus on the big picture. A reviewer checks the evidence and flags gaps before the lead writes the report.</p>
+            </details>
+          </div>
+        </article>
+        <article class="project" id="analytics" aria-labelledby="analytics-title">
+          <div class="cover"><img src="assets/analytics.webp" loading="lazy" decoding="async" width="764" height="508" alt=""></div>
+          <div class="project-body">
+            <h3 id="analytics-title">E-commerce AI Analytics</h3>
+            <p>I built an agent that turns everyday sales questions into charts. If a database request fails, it reads the error, revises the request, and tries again.</p>
+            <div class="project-links"><a class="text-link" href="https://ecommerce-data-agent.streamlit.app/">Live demo <svg aria-hidden="true" class="icon"><use href="#external"/></svg></a><a class="text-link" href="https://github.com/katta-karthik/ai_agent_for_ecommerce-data">Source code <svg aria-hidden="true" class="icon"><use href="#external"/></svg></a></div>
+            <details class="project-details">
+              <summary>How I built it</summary>
+              <p class="stack">LangGraph · SQLite · Gemini · Meta Prompt Guard · MCP</p>
               <ol class="trace-stages">
-                <li><h4>Plan</h4><p>A lead agent breaks the research objective into questions that can be investigated independently.</p></li>
-                <li><h4>Delegate</h4><p>Specialized agents research those questions and write findings to disk, keeping bulky evidence out of the lead agent’s context.</p></li>
-                <li><h4>Verify</h4><p>A fact-verification agent checks the findings and identifies gaps before the final report is written.</p></li>
-                <li><h4>Synthesize</h4><p>The lead agent draws on the verified findings to write the report.</p></li>
+                <li><h4>Start with a question</h4><p>Suppose a shop owner asks, “How much did we sell last month?” The agent looks for a sales total, but the store only records individual items.</p></li>
+                <li><h4>Use the error to try a different approach</h4><p>I used LangGraph to send the error back to the agent. It checks which numbers are available, then multiplies each price by the quantity sold and adds up the results.</p></li>
+                <li><h4>Protect the original records</h4><p>I gave the agent read-only access so it can check its calculations and create a chart without changing the store’s data.</p></li>
               </ol>
             </details>
           </div>
         </article>
-
+        <article class="project" id="nexusrag" aria-labelledby="nexus-title">
+          <div class="cover"><img src="assets/documents.webp" loading="lazy" decoding="async" width="764" height="508" alt=""></div>
+          <div class="project-body">
+            <h3 id="nexus-title">NexusRAG</h3>
+            <p>I made a search tool that finds answers across documents, even when you use different words. Each answer links back to the original page.</p>
+            <div class="project-links"><a class="text-link" href="https://nexus-doc-rag.streamlit.app/">Live demo <svg aria-hidden="true" class="icon"><use href="#external"/></svg></a><a class="text-link" href="https://github.com/katta-karthik/Nexus_RAG">Source code <svg aria-hidden="true" class="icon"><use href="#external"/></svg></a></div>
+            <details class="project-details">
+              <summary>How I built it</summary>
+              <p class="stack">ChromaDB · BM25 · FlashRank · Groq · Streamlit</p>
+              <ol class="trace-stages">
+                <li><h4>Search two ways</h4><p>A question about “days off” might be answered under “annual leave.” I combined searches for exact words and similar meanings to catch both.</p></li>
+                <li><h4>Choose the strongest passages</h4><p>I use FlashRank to compare the matches against the question before the AI writes an answer.</p></li>
+                <li><h4>Keep the page number</h4><p>I store the source page with every passage so readers can check the wording for themselves.</p></li>
+              </ol>
+            </details>
+          </div>
+        </article>
         <article class="project" id="shopping" aria-labelledby="shopping-title">
           <div class="cover"><img src="assets/shopping.webp" loading="lazy" decoding="async" width="764" height="508" alt=""></div>
-          <div class="project-heading">
-            <p class="label">Online shopping</p>
-            <h3 id="shopping-title">AI Sales Associate</h3>
-          </div>
           <div class="project-body">
-            <p>A shopper can ask “Do you have this in my size?” right on a product page. The assistant checks the available options and helps them choose.</p>
+            <h3 id="shopping-title">AI Sales Associate</h3>
+            <p>I built a shopping assistant that reads the product page and helps customers compare options and find an available size.</p>
             <div class="project-links"><a class="text-link" href="https://github.com/katta-karthik/ai-sales-associate">Source code <svg aria-hidden="true" class="icon"><use href="#external"/></svg></a></div>
             <details class="project-details">
-              <summary>Technical details</summary>
+              <summary>How I built it</summary>
               <p class="stack">Python · Storefront widget</p>
               <ol class="trace-stages">
                 <li><h4>Read the page</h4><p>The store widget passes the shopper’s question and the product they’re viewing to the assistant.</p></li>
@@ -144,148 +158,78 @@
             </details>
           </div>
         </article>
+      </section>
 
-        <article class="project" id="nexusrag" aria-labelledby="nexus-title">
-          <div class="cover"><img src="assets/documents.webp" loading="lazy" decoding="async" width="764" height="508" alt=""></div>
-          <div class="project-heading">
-            <p class="label">Document search</p>
-            <h3 id="nexus-title">NexusRAG</h3>
-          </div>
-          <div class="project-body">
-            <p>Ask a question about a set of documents. NexusRAG finds the answer and shows the pages it used, so you can check for yourself.</p>
-            <div class="project-links"><a class="text-link" href="https://nexus-doc-rag.streamlit.app/">Live demo <svg aria-hidden="true" class="icon"><use href="#external"/></svg></a><a class="text-link" href="https://github.com/katta-karthik/Nexus_RAG">Source code <svg aria-hidden="true" class="icon"><use href="#external"/></svg></a></div>
-            <details class="project-details">
-              <summary>Technical details</summary>
-              <p class="stack">ChromaDB · BM25 · FlashRank · Groq · Streamlit</p>
-              <ol class="trace-stages">
-                <li><h4>Ingest</h4><p>Parse, clean, and split documents into semantic chunks while keeping track of their source pages.</p></li>
-                <li><h4>Retrieve</h4><p>Search ChromaDB vectors and BM25 keywords, then combine the two rankings with Reciprocal Rank Fusion.</p></li>
-                <li><h4>Rerank</h4><p>Use FlashRank to score how well candidate passages answer the question before sending them to the model.</p></li>
-                <li><h4>Cite</h4><p>Generate an answer from the retrieved context and cite the source pages so readers can check the evidence.</p></li>
-              </ol>
-            </details>
-          </div>
-        </article>
-
-        <article class="project" id="analytics" aria-labelledby="analytics-title">
-          <div class="cover"><img src="assets/analytics.webp" loading="lazy" decoding="async" width="764" height="508" alt=""></div>
-          <div class="project-heading">
-            <p class="label">Sales assistant</p>
-            <h3 id="analytics-title">E-commerce AI Analytics</h3>
-          </div>
-          <div class="project-body">
-            <p>Ask “What sold best last month?” and see the answer in a chart. If a database query fails, the agent checks what went wrong and tries again.</p>
-            <div class="project-links"><a class="text-link" href="https://ecommerce-data-agent.streamlit.app/">Live demo <svg aria-hidden="true" class="icon"><use href="#external"/></svg></a><a class="text-link" href="https://github.com/katta-karthik/ai_agent_for_ecommerce-data">Source code <svg aria-hidden="true" class="icon"><use href="#external"/></svg></a></div>
-            <details class="project-details">
-              <summary>Technical details</summary>
-              <p class="stack">LangGraph · SQLite · Gemini · Meta Prompt Guard · MCP</p>
-              <ol class="trace-stages">
-                <li><h4>Draft</h4><p>The agent translates “Show me total revenue” into a query. In this example, it assumes the sales table has a revenue column.</p></li>
-                <li><h4>Fail</h4><p>SQLite returns <code>no such column: revenue</code>. LangGraph routes that error back to the query planner.</p></li>
-                <li><h4>Repair</h4><p>The agent rewrites the query using the schema. In this example, it totals the line items using <code>SUM(quantity * unit_price)</code>.</p></li>
-                <li><h4>Return</h4><p>The revised query runs in the read-only database session. The agent can use the returned data to generate a chart.</p></li>
-              </ol>
-            </details>
-          </div>
-        </article>
-      </div>
-    </section>
-
-    <section id="capabilities" class="capabilities" aria-labelledby="capabilities-title">
-      <div class="shell editorial-section expertise-layout">
-        <div>
-          <h2 id="capabilities-title">What I <em>build</em></h2>
-          <p class="section-intro">I build autonomous agents with LangChain, LangGraph, and Deep Agents. Here’s how I keep them working reliably after launch.</p>
-        </div>
-        <div class="abilities">
-          <details open>
-            <summary>Agents that work around the clock</summary>
-            <p>A new order, email, or scheduled check can start a job. If a service goes down, the agent saves its progress and picks up where it left off.</p>
-          </details>
-          <details>
-            <summary>Teams of specialist agents</summary>
-            <p>I design multi-agent systems that share the work. One agent plans, others investigate in parallel, and a reviewer checks their findings before the team delivers a result.</p>
-          </details>
-          <details>
-            <summary>Agents that learn from feedback</summary>
-            <p>When someone corrects an answer, the system can use that feedback to propose a better approach. I test changes on past tasks before letting agents use them on new ones.</p>
-          </details>
-          <details>
-            <summary>Production systems people can oversee</summary>
-            <p>I connect agents to the tools a team already uses. I set limits on what agents can do, record their actions, and pause for human approval when a decision needs it.</p>
-          </details>
-        </div>
-      </div>
-    </section>
-
-    <section class="source-section" id="opensource" aria-labelledby="source-title">
-      <div class="shell source-inner">
-        <div class="section-heading source-heading">
-          <h2 id="source-title">Open <em>source</em></h2>
-          <a class="text-link" href="https://github.com/katta-karthik">GitHub profile <span aria-hidden="true">↗</span></a>
+      <section class="chapter" id="opensource" aria-labelledby="source-title">
+        <div class="section-heading">
+          <h2 id="source-title">Open source</h2>
+          <a class="text-link" href="https://github.com/katta-karthik">GitHub profile <svg aria-hidden="true" class="icon"><use href="#external"/></svg></a>
         </div>
         <ul class="source-list">
-          <li><a href="https://github.com/langchain-ai/design-agent/pull/50"><span class="label">LangChain · #50</span><strong>Generate several images at once</strong><span>I added support for creating multiple high-resolution images with Gemini in one request.</span><span class="source-arrow" aria-hidden="true">↗</span></a></li>
-          <li><a href="https://github.com/CopilotKit/CopilotKit/pull/8042"><span class="label">CopilotKit · #8042</span><strong>Cancel a task and keep chatting</strong><span>I proposed a fix so you can cancel an AI task and still ask a follow-up question.</span><span class="source-arrow" aria-hidden="true">↗</span></a></li>
-          <li><a href="https://github.com/OpenHands/software-agent-sdk/pull/6292"><span class="label">OpenHands · #6292</span><strong>Recover from a tool error</strong><span>I proposed a fix so the coding assistant can keep working when it sends unexpected information to one of its tools.</span><span class="source-arrow" aria-hidden="true">↗</span></a></li>
+          <li><a href="https://github.com/langchain-ai/design-agent/pull/50">
+            <svg class="icon merge" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="6" cy="5" r="2.5"/><circle cx="6" cy="19" r="2.5"/><circle cx="18" cy="12" r="2.5"/><path d="M6 8v8M8 7q2 5 7.5 5"/></svg><div><h3>LangChain <span>#50 · Merged</span></h3><p>I added Gemini image generation so the design assistant can create several high-resolution images in one request.</p></div><svg aria-hidden="true" class="icon"><use href="#external"/></svg></a></li>
+          <li><a href="https://github.com/langchain-ai/design-agent/pull/38">
+            <svg class="icon merge" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="6" cy="5" r="2.5"/><circle cx="6" cy="19" r="2.5"/><circle cx="18" cy="12" r="2.5"/><path d="M6 8v8M8 7q2 5 7.5 5"/></svg><div><h3>LangChain <span>#38 · Merged</span></h3><p>I fixed a time zone issue that prevented the design assistant from running on some Windows machines.</p></div><svg aria-hidden="true" class="icon"><use href="#external"/></svg></a></li>
+          <li><a href="https://github.com/CopilotKit/CopilotKit/pull/8042">
+            <img class="brand-icon" src="assets/github.svg" width="20" height="20" alt=""><div><h3>CopilotKit <span>#8042 · Proposed</span></h3><p>I proposed a fix that lets you cancel an AI task and still ask a follow-up question in the same chat.</p></div><svg aria-hidden="true" class="icon"><use href="#external"/></svg></a></li>
+          <li><a href="https://github.com/OpenHands/software-agent-sdk/pull/6292">
+            <img class="brand-icon" src="assets/github.svg" width="20" height="20" alt=""><div><h3>OpenHands <span>#6292 · Proposed</span></h3><p>I proposed a way for a coding agent to keep working when it sends unexpected information to a tool.</p></div><svg aria-hidden="true" class="icon"><use href="#external"/></svg></a></li>
         </ul>
         <details class="more-source">
           <summary>More changes on GitHub</summary>
           <ul>
-            <li><a href="https://github.com/langchain-ai/design-agent/pull/38">LangChain #38 · Windows timezone compatibility ↗</a></li>
             <li><a href="https://github.com/langchain-ai/design-agent/pull/53">LangChain #53 · Error handling for media and fetch tools ↗</a></li>
             <li><a href="https://github.com/TerseAI/durable-actors/pull/400">Durable Actors #400 · Persistence adapters for LangGraph and LangChain ↗</a></li>
             <li><a href="https://github.com/Arvo-AI/aurora/pull/758">Aurora #758 · Derive remediation status from execution results ↗</a></li>
           </ul>
         </details>
-      </div>
-    </section>
+      </section>
 
-    <section class="background" id="about" aria-labelledby="about-title">
-      <div class="shell editorial-section">
-        <div class="section-heading">
-          <h2 id="about-title">About <em>me</em></h2>
-          <p>I’m an AI Agent Engineer and an M.Tech graduate in Computer Science and Engineering from Vellore Institute of Technology. I take agent systems from the first prototype to production.</p>
-          <p>I’m especially interested in what happens after launch. I study where agents get stuck, help them recover, and test whether they do better the next time. I also contribute fixes and features to the open-source tools I rely on.</p>
+      <section class="chapter" id="journey" aria-labelledby="journey-title">
+        <h2 id="journey-title">Experience</h2>
+        <article class="job">
+          <time datetime="2026-11">Nov 2026</time>
+          <div><h3>Open Source Contributor</h3><p class="place">LangChain · Design Agent</p>
+          <p>I worked with maintainers to bring image generation to Design Agent and tested the changes across platforms.</p>
+          <a class="text-link" href="#opensource">View contributions ↑</a></div>
+        </article>
+        <article class="job">
+          <time datetime="2025-04">Apr 2025</time>
+          <div><h3>AI Task Contributor</h3><p class="place">Soul AI · Freelance</p>
+          <p>On Project Shield, I tested how language models handled difficult requests and reviewed their answers for safety and accuracy.</p>
+          <a class="text-link" href="https://drive.google.com/file/d/1rxj9jjCBWw_k7YBBMi82YyqKfKlP5Hup/view?usp=sharing">Experience certificate <svg aria-hidden="true" class="icon"><use href="#external"/></svg></a></div>
+        </article>
+      </section>
+
+      <section class="chapter bio" id="about" aria-labelledby="about-title">
+        <h2 id="about-title">About me</h2>
+        <p>I’m Karthik, an AI Agent Engineer based in Hyderabad and an M.Tech graduate in Computer Science and Engineering from Vellore Institute of Technology.</p>
+        <p>I take agents from the first prototype to production. The part that interests me most is what happens after launch. When someone corrects an agent, how do we keep it from making the same mistake tomorrow?</p>
+        <p>That’s where I focus my work on self-improving agents. I build ways for them to learn from corrections and test a new approach against past tasks before using it again. I also contribute fixes to the open-source tools I use along the way.</p>
+        <h3 id="skills">My toolkit</h3>
+        <ul class="tools">
+          <li><img src="assets/python.svg" alt="">Python</li>
+          <li><img src="assets/langchain.svg" alt="">LangChain</li>
+          <li><img src="assets/langgraph.svg" alt="">LangGraph</li>
+          <li><img src="assets/modelcontextprotocol.svg" alt="">MCP</li>
+          <li><img src="assets/fastapi.svg" alt="">FastAPI</li>
+          <li><img src="assets/docker.svg" alt="">Docker</li>
+        </ul>
+        <p class="courses">I’ve completed LangChain Academy courses in LangChain, LangGraph, and Deep Agents.</p>
+      </section>
+
+      <footer id="contact" class="chapter">
+        <h2>Get in touch</h2>
+        <p>I’m looking for a full-time AI Agent Engineer role. If you’re hiring, I’d love to hear what your team is working on.</p>
+        <a class="email" href="mailto:kattakarthik8008@gmail.com">kattakarthik8008@gmail.com <svg aria-hidden="true" class="icon"><use href="#external"/></svg></a>
+        <div class="contact-links">
+          <a href="tel:+918008456790">Call me</a>
+          <a href="https://www.linkedin.com/in/katta-karthik/">LinkedIn <svg aria-hidden="true" class="icon"><use href="#external"/></svg></a>
+          <a href="Katta_Karthik_Resume.pdf">Résumé <svg aria-hidden="true" class="icon"><use href="#external"/></svg></a>
+          <a class="back-top" href="#top">Back to top ↑</a>
         </div>
-        <div class="background-grid">
-          <section id="journey" aria-labelledby="journey-title">
-            <h3 id="journey-title">Experience</h3>
-            <dl class="record">
-              <dt>2026–present</dt><dd><strong>Open Source Contributor</strong><p>LangChain merged my changes to image generation and Windows support in its design assistant.</p><a href="#opensource">See my contributions ↑</a></dd>
-              <dt>April 2025</dt><dd><strong>AI Task Contributor, Soul AI</strong><p>Tested how AI models responded to difficult requests and follow-up questions on Project Shield.</p><a href="https://drive.google.com/file/d/1rxj9jjCBWw_k7YBBMi82YyqKfKlP5Hup/view?usp=sharing">Experience certificate ↗</a></dd>
-            </dl>
-          </section>
-          <section id="skills" aria-labelledby="skills-title">
-            <h3 id="skills-title">My engineering toolkit</h3>
-            <dl class="tool-list">
-              <div><dt>Agent orchestration</dt><dd>LangChain, LangGraph, Deep Agents, and MCP.</dd></div>
-              <div><dt>Production engineering</dt><dd>Python, FastAPI, Docker, and GitHub Actions.</dd></div>
-            </dl>
-          </section>
-        </div>
-      </div>
-    </section>
-  </main>
-  <footer class="contact" id="contact">
-    <div class="shell">
-      <div class="contact-main">
-        <div>
-          <p class="availability">Available for full-time roles</p>
-          <h2>Let’s <em>talk.</em></h2>
-          <p>Hiring an AI Agent Engineer? I’d love to hear what your team is building.</p>
-          <a class="primary" href="mailto:kattakarthik8008@gmail.com">kattakarthik8008@gmail.com <svg aria-hidden="true" class="icon"><use href="#external"/></svg></a>
-        </div>
-        <img class="signoff" src="assets/plane.webp" width="359" height="212" loading="lazy" alt="">
-      </div>
-      <div class="contact-links">
-        <a href="https://www.linkedin.com/in/katta-karthik/">LinkedIn <svg aria-hidden="true" class="icon"><use href="#external"/></svg></a>
-        <a href="https://github.com/katta-karthik">GitHub <svg aria-hidden="true" class="icon"><use href="#external"/></svg></a>
-        <a href="tel:+918008456790">Call <svg aria-hidden="true" class="icon"><use href="#external"/></svg></a>
-        <a href="Katta_Karthik_Resume.pdf">Résumé <svg aria-hidden="true" class="icon"><use href="#external"/></svg></a>
-        <a class="back-top" href="#top">Back to top <svg aria-hidden="true" class="icon"><use href="#down"/></svg></a>
-      </div>
-    </div>
-  </footer>
+      </footer>
+    </main>
+  </div>
 </body>
 </html>
