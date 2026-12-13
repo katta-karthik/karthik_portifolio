@@ -1,32 +1,18 @@
-# Katta Karthik — Agentic AI Engineer
+# Katta Karthik — AI Engineer
 
-My [portfolio](https://katta-karthik.github.io/) brings together my AI agent projects, open-source contributions, work experience, and résumé.
+Personal portfolio for [Katta Karthik](https://katta-karthik.github.io/), showcasing multi-agent workflows, hybrid RAG architectures, upstream open-source contributions, and experience.
 
-The site uses static HTML, CSS, and JavaScript with no build step. Project notes expand with native HTML controls. A day-and-night animation illustrates multi-agent coordination. A team of four learns to check stock before comparing prices, then applies that lesson to a new request. The clock, prices and stock checks are simulated. Playback pauses offscreen and visitors can pause it manually. Reduced motion shows the final result.
+## Structure
 
-DM Sans and Instrument Serif are self-hosted in `assets/` with their licenses. Technology marks come from [Simple Icons](https://simpleicons.org/).
+- `index.html`: Semantic static markup covering overview, multi-agent simulation, featured projects (`DeepScope`, `NexusRAG`, `E-commerce AI Analytics`, `AI Sales Associate`), upstream PRs, experience/education, and contact links.
+- `style.css`: Responsive dark theme (`#101113` canvas, `#ff9259` accent, self-hosted `DM Sans` and `Instrument Serif` typography) with a compact sticky/popover navigation header and full-width section grids.
+- `script.js`: Adaptive navigation layout observer (`is-wide` vs. native `popover="auto"` menu), scroll-spy active link tracking, and Web Animations API timeline controls with `IntersectionObserver` and `prefers-reduced-motion` support.
+- `assets/`: Monochrome gradient portrait, 3D project illustrations, and technology icons.
 
----
+## Local Preview
 
-## Deploy to GitHub Pages
-
-GitHub Pages serves the root of the `main` branch in [katta-karthik/katta-karthik.github.io](https://github.com/katta-karthik/katta-karthik.github.io). With that repository configured as the `user-site` remote, use the following command to publish a reviewed commit.
-
-```bash
-git push user-site HEAD:main
+```powershell
+python -m http.server 8000
 ```
 
----
-
-## Local preview
-
-Run a local development server using Python.
-
-```bash
-python -m http.server 8000 --bind 127.0.0.1
-```
-Then open [the local preview](http://127.0.0.1:8000/).
-
----
-
-© 2026 [Katta Karthik](https://github.com/katta-karthik)
+Open `http://localhost:8000` in your browser.
