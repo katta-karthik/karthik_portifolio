@@ -2,7 +2,7 @@
 
 My [portfolio](https://katta-karthik.github.io/) brings together my AI agent projects, open-source contributions, work experience, and résumé.
 
-The site uses static HTML, CSS, and JavaScript with no build step. Project notes expand with native HTML controls. The profile animation pauses offscreen and has a pause button. Both the portrait and DeepScope example respect reduced motion.
+The site uses static HTML, CSS, and JavaScript with no build step. Project notes expand with native HTML controls. A short shopping animation shows how two agents exchange feedback and find an in-stock item within budget. The prices and stock checks are illustrative. Playback pauses offscreen and visitors can pause it manually. Reduced motion shows the final result.
 
 DM Sans and Instrument Serif are self-hosted in `assets/` with their licenses. Technology marks come from [Simple Icons](https://simpleicons.org/).
 

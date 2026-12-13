@@ -27,20 +27,39 @@
   <svg class="symbols" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
     <symbol id="external" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></symbol>
     <symbol id="down" viewBox="0 0 24 24"><path d="M12 3v18m-7-7 7 7 7-7" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+    <linearGradient id="polish" x2=".8" y2="1">
+      <stop stop-color="#fff" stop-opacity=".8"/>
+      <stop offset=".29" stop-color="#fff" stop-opacity=".12"/>
+      <stop offset=".55" stop-color="#241530" stop-opacity=".12"/>
+      <stop offset="1" stop-color="#00051c" stop-opacity=".65"/>
+    </linearGradient>
+    <symbol id="earpiece" viewBox="0 0 28 43">
+      <rect x="12" y="1" width="15" height="41" rx="7.5" fill="#171b25" stroke="#636877"/>
+      <rect x="12" y="1" width="15" height="41" rx="7.5" fill="url(#polish)"/>
+      <path id="shell" d="M5 6Q6 2 13 2h3v39h-3Q6 41 5 37L2 31V12Z"/>
+      <use href="#shell" fill="currentColor"/>
+      <use href="#shell" fill="url(#polish)"/>
+      <rect x="1" y="9" width="9" height="25" rx="4.5" fill="currentColor"/>
+      <rect x="1" y="9" width="9" height="25" rx="4.5" fill="url(#polish)"/>
+    </symbol>
+    <symbol id="headphones" viewBox="0 0 100 94">
+      <path id="headband" d="M10 62V45a40 40 0 0 1 80 0v17" fill="none" stroke-width="9"/>
+      <use href="#headband" stroke="currentColor"/>
+      <use href="#headband" stroke="url(#polish)"/>
+      <path d="M10 46v15m80-15v15" stroke="#ccd0de" stroke-width="5"/>
+      <use href="#earpiece" x="5" y="49" width="28" height="43" transform="rotate(-14 19 68)"/>
+      <use href="#earpiece" x="5" y="49" width="28" height="43" transform="translate(100) scale(-1 1) rotate(-14 19 68)"/>
+    </symbol>
+    <symbol id="check" viewBox="0 0 24 24"><path d="m5 12 5 5L20 7" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+    <symbol id="cross" viewBox="0 0 24 24"><path d="m6 6 12 12M18 6 6 18" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round"/></symbol>
   </svg>
   <a class="skip" href="#main">Skip to content</a>
   <div class="portfolio">
     <aside class="profile" aria-labelledby="name">
       <div class="portrait">
-        <div class="orbit" aria-hidden="true"></div>
         <div class="photo">
           <img src="assets/karthik.webp" width="680" height="680" fetchpriority="high" alt="Katta Karthik">
         </div>
-        <img class="scout" src="assets/scout.webp" width="285" height="263" alt="">
-        <img class="helper" src="assets/helper.webp" width="296" height="298" alt="">
-        <button class="motion" aria-label="Pause animation" type="button" hidden>
-          <svg viewBox="0 0 20 20" aria-hidden="true"><path d="M6 4v12m8-12v12" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        </button>
       </div>
       <div class="identity">
         <h1 id="name"><a href="#top">Katta Karthik<span>.</span></a></h1>
@@ -56,6 +75,52 @@
           <svg class="icon" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"><rect x="2" y="4.5" width="20" height="15" rx="3"/><path d="m3 6 9 7 9-7"/></svg>
         </a>
       </div>
+
+      <figure class="agent-demo" aria-label="Shopping example with two AI agents">
+        <figcaption>
+          <span class="request">Headphones under ₹2,000?</span>
+          <button class="motion" aria-label="Pause animation" type="button" hidden>
+            <svg viewBox="0 0 20 20" aria-hidden="true"><path d="M6 4v12m8-12v12" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
+          </button>
+        </figcaption>
+        <div class="task-stage" role="img" aria-label="The search agent sends a ₹1,499 pair to the stock agent. It’s sold out, so the stock agent asks for another option. Together they find a pair in stock for ₹1,799.">
+          <div class="track" aria-hidden="true">
+            <span class="signal send"></span>
+            <span class="signal rejected"><svg><use href="#cross"/></svg></span>
+            <span class="signal accepted"><svg><use href="#check"/></svg></span>
+          </div>
+          <div class="agent finder" aria-hidden="true">
+            <img src="assets/helper.webp" width="296" height="298" alt="">
+            Search agent
+          </div>
+          <div class="agent checker" aria-hidden="true">
+            <img src="assets/scout.webp" width="285" height="263" alt="">
+            Stock agent
+          </div>
+          <div class="option first-pair" aria-hidden="true">
+            <svg><use href="#headphones"/></svg>
+            <span>₹1,499</span>
+            <svg class="stamp"><use href="#cross"/></svg>
+          </div>
+          <div class="option next-pair" aria-hidden="true">
+            <svg><use href="#headphones"/></svg>
+            <span>₹1,799</span>
+            <svg class="stamp"><use href="#check"/></svg>
+          </div>
+          <svg class="lens" aria-hidden="true" viewBox="0 0 40 40" fill="none" stroke-width="4" stroke-linecap="round">
+            <circle cx="16" cy="16" r="12" stroke="#e6ecff" fill="#7cbbf0" fill-opacity=".32"/>
+            <path d="M9 15q.5-5 6-6" stroke="white" stroke-width="2.3"/>
+            <path d="M25 25l10 10" stroke="#ff9a58" stroke-width="6"/>
+          </svg>
+          <div class="outcomes" aria-hidden="true">
+            <span class="finding">Finding a pair…</span>
+            <span class="checking">Checking stock…</span>
+            <span class="sold"><svg class="icon"><use href="#cross"/></svg>Sold out · Try another</span>
+            <span class="retry">Found another pair</span>
+            <span class="found"><svg class="icon"><use href="#check"/></svg>In stock · Within budget</span>
+          </div>
+        </div>
+      </figure>
     </aside>
 
     <main id="main" tabindex="-1">
